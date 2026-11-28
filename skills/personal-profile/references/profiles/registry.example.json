@@ -1,0 +1,11 @@
+{
+  "activeProfile": "default",
+  "profiles": {
+    "default": {
+      "displayName": "Default Profile",
+      "description": "Primary personal and professional profile",
+      "path": "profiles/default",
+      "updatedAt": "YYYY-MM-DD"
+    }
+  }
+}

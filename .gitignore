@@ -1,0 +1,14 @@
+# Ignore all private user profiles and local active-profile registry when sharing online
+skills/personal-profile/references/profiles/*
+!skills/personal-profile/references/profiles/.gitkeep
+!skills/personal-profile/references/profiles/registry.example.json
+
+# Ignore any legacy or top-level files in references/ outside templates/ and profiles/
+skills/personal-profile/references/*.md
+skills/personal-profile/references/*.txt
+skills/personal-profile/references/*.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.local.*

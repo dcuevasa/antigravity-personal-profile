@@ -1,0 +1,12 @@
+{
+  "name": "personal-profile",
+  "displayName": "Personal Profile & Voice Manager",
+  "version": "1.1.1",
+  "description": "Generalist multi-profile manager for storing, syncing, and reusing personal profiles, public links (Website, GitHub, Google Scholar, ORCID, LinkedIn, Drive), and channel/audience writing styles using progressive disclosure.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a new profile from my website, GitHub, and resume",
+    "Sync my active profile with my latest website, GitHub, and Google Scholar updates",
+    "Draft a LinkedIn or WhatsApp message using my active profile and tone"
+  ]
+}
